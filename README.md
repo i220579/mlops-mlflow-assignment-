@@ -1,6 +1,4 @@
-Sure, Ammad! Here’s a complete **README.md** tailored for your MLflow MLOps assignment. You can place it in the root of your project.
-
----
+README
 
 ```markdown
 # MLOps MLflow Assignment
@@ -36,7 +34,7 @@ mlops-mlflow-assignment/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Ammad-Nasir/mlops-mlflow-assignment.git
+git clone https://github.com/i220579/mlops-mlflow-assignment.git
 cd "mlops 4"
 ````
 

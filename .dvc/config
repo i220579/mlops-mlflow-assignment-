@@ -1,4 +1,4 @@
 [core]
     remote = storage
 ['remote "storage"']
-    url = C:\Users\ammad\.gemini\antigravity\scratch\mlops 4\dvc_storage
+    url = /home/ali/Downloads/mlops_4/dvc_storage
